@@ -2,13 +2,18 @@
 HematoVision aims to develop an accurate and efficient model for classifying blood cells by employing transfer learning techniques. Utilizing a dataset of 12,000 annotated blood cell images, categorized into distinct classes such as eosinophils, lymphocytes, monocytes, and neutrophils.
 ## Team Details
 | Field        | Information                      |
-|--------------|----------------------------------|
-| Team ID      | LTVIP2026TMIDS65618              |
-| Team Size    | 4                                |
-| Team Leader  | Kashapogu Raju                   |
-| Member 1     | Bhumireddy Padmavathi            |
-| Member 2     | Posa Jayavardhan                 |
-| Member 3     | Kakaria Umesh Chandra Reddy      |
+
+Team ID : LTVIP2026TMIDS69858
+
+Team Size : 4
+
+Team Leader : Deepthi Konumkula
+
+Team member : Ch Vivek Reddy
+
+Team member : Gemidi Sai Nikhitha Yadav
+
+Team member : Hemanth Kumar
 ## [Project Demo Video Link]
 <https://drive.google.com/file/d/1E3Spvh4xewJBQz-IMjXcovUnqw16OVQx/view?usp=drivesdk>
 ## Technologies Used
